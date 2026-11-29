@@ -7,9 +7,9 @@ A proprietary framework for detecting institutional regime shifts before price i
 <!-- LAMBDA_START -->
 🔴 **3 CRITICAL** · 🟠 **3 ELEVATED** · 🟢 **4 NORMAL**
 
-🔴 **1 Q4** *(Crash Risk)* · 🟠 **0 Q3** *(Rotating)* · 🟡 **7 Q2** *(Fragile)* · 🟢 **2 Q1** *(Stable)*
+🔴 **1 Q4** *(Crash Risk)* · 🟠 **1 Q3** *(Rotating)* · 🟡 **7 Q2** *(Fragile)* · 🟢 **1 Q1** *(Stable)*
 
-🌐 **Systemic Regime Score: 10/30** — 🟠 *WATCH*
+🌐 **Systemic Regime Score: 12/30** — 🟠 *WATCH*
 
 <!-- SCORECARD_START -->
 **Episode hit rate (resolved-only): 3/22 (14%); 9 open** | Q4 channel: 2/8 (25%); 3 open | 28 calls pending | [methodology](METHODOLOGY.md) / [scorecard](signals/scorecard.json)
@@ -24,12 +24,12 @@ _No regime changes since yesterday._
 | Market | Λ-F | Λ% | 30d Trend | Elev | Corr | C% | R | Quadrant | Regime | Action | Since |
 |--------|-----|----|-----------|------|------|----|---|----------|--------|--------|-------|
 | 🟢 Commodities | 3.19 | 2% | `▆█▆▅▅▆▃▁▁▃▄▄` | -- | 0.04 | 8% | 86 | 🟡 Q2 | Normal | Monitor | 2026-10-27 |
-| 🔴 Gold | 3.84 | 40% | `▆▅▄▃▂▁▁▁▃▆▇█` | -- | 0.36 | 98% | 86 | 🟡 Q2 | **CRITICAL** (C) | Monitor | 2026-11-25 |
+| 🔴 Gold | 3.84 | 39% | `▆▅▄▃▂▁▁▁▃▆▇█` | -- | 0.36 | 98% | 86 | 🟡 Q2 | **CRITICAL** (C) | Monitor | 2026-11-25 |
 | 🔴 Silver | 3.68 | 26% | `█▇▆▅▂▂▂▁▁▁▂▃` | -- | 0.27 | 91% | 86 | 🟡 Q2 | **CRITICAL** (C) | Monitor | 2026-11-26 |
-| 🟢 Crypto (BTC) | 3.95 | 71% | `▅▅▄▇█▇▄▃▂▂▁▃` | -- | 0.79 | 56% | 55 | 🟢 Q1 | Normal | Maintain | 2026-11-23 |
-| 🟠 Ethereum | 3.99 | 62% | `▇▇▆▇█▆▄▃▁▁▁▃` | 5d | 0.83 | 75% | 55 | 🟢 Q1 | ELEVATED (LC) | Maintain | 2026-11-21 |
+| 🟢 Crypto (BTC) | 3.99 | 80% | `▅▄▅▇█▅▃▂▃▂▁▄` | -- | 0.79 | 56% | 56 | 🟠 Q3 | Normal | Prepare | 2026-11-23 |
+| 🟠 Ethereum | 4.02 | 71% | `▇▇▇▇█▅▃▂▂▁▁▄` | 5d | 0.83 | 76% | 56 | 🟢 Q1 | ELEVATED (LC) | Maintain | 2026-11-21 |
 | 🟠 US Equity (SPY) | 3.53 | 13% | `▅▃▁▂▁▁▂▆▇▆▇█` | -- | 0.45 | 77% | 86 | 🟡 Q2 | ELEVATED (C) | Monitor | 2026-11-25 |
-| 🟠 UK Equity (EWU) | 3.76 | 16% | `▄▄▄▆█▅▅▆▄▂▁▂` | 3d | 0.70 | 67% | 86 | 🟡 Q2 | ELEVATED (L) | Monitor | 2026-11-25 |
+| 🟠 UK Equity (EWU) | 3.76 | 16% | `▄▄▄▆█▅▅▆▄▂▁▂` | 4d | 0.70 | 67% | 86 | 🟡 Q2 | ELEVATED (L) | Monitor | 2026-11-25 |
 | 🟢 Germany (EWG) | 3.64 | 4% | `█▆▅▅▂▃▃▅▄▂▃▁` | -- | 0.60 | 53% | 86 | 🟡 Q2 | Normal | Monitor | 2026-11-22 |
 | 🔴 Bonds | 4.04 | 89% | `▁▃▁▁▃▃▅▄▄▆█▄` | 14d* | 0.67 | 33% | 86 | 🔴 Q4 | **CRITICAL** (L) | Reduce | 2026-10-07 |
 | 🟢 Emerging Markets | 3.17 | 0% | `█▇▄▃▂▁▁▁▁▂▁▁` | -- | 0.41 | 33% | 86 | 🟡 Q2 | Normal | Monitor | 2026-09-02 |
