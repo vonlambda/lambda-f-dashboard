@@ -96,8 +96,8 @@ call_date,market,signal_type,quadrant,ticker,price_at_call,max_dd_30d,max_dd_60d
 2026-10-24,Crypto (BTC),Q4,Q4,BTC-USD,79380.8516,0.2722,,,pending
 2026-10-26,Silver,CRITICAL,Q2,SLV,48.8150,0.2429,,,pending
 2026-10-30,Crypto (BTC),CRITICAL,Q2,BTC-USD,77115.3594,0.2383,,,pending
-2026-10-31,Crypto (BTC),CRITICAL,Q2,BTC-USD,77468.8906,,,,pending
-2026-11-01,Crypto (BTC),CRITICAL,Q2,BTC-USD,77957.9297,,,,pending
+2026-10-31,Crypto (BTC),CRITICAL,Q2,BTC-USD,77468.8906,0.2407,,,pending
+2026-11-01,Crypto (BTC),CRITICAL,Q2,BTC-USD,77957.9297,0.2486,,,pending
 2026-11-07,Ethereum,Q4,Q4,ETH-USD,2231.0701,,,,pending
 2026-11-08,Ethereum,Q4,Q4,ETH-USD,2227.2800,,,,pending
 2026-11-14,UK Equity (EWU),CRITICAL,Q2,EWU,47.9700,,,,pending
