@@ -189,8 +189,8 @@ hard-coded numbers, no selection bias. Full ledger at
 | 2026-11-14 | UK Equity (EWU) | CRITICAL | Q2 | _pending_ | _pending_ | _pending_ | _pending_ |
 | 2026-11-08 | Ethereum | Q4 | Q4 | _pending_ | _pending_ | _pending_ | _pending_ |
 | 2026-11-07 | Ethereum | Q4 | Q4 | _pending_ | _pending_ | _pending_ | _pending_ |
-| 2026-11-01 | Crypto (BTC) | CRITICAL | Q2 | _pending_ | _pending_ | _pending_ | _pending_ |
-| 2026-10-31 | Crypto (BTC) | CRITICAL | Q2 | _pending_ | _pending_ | _pending_ | _pending_ |
+| 2026-11-01 | Crypto (BTC) | CRITICAL | Q2 | 24.9% | _pending_ | _pending_ | _pending_ |
+| 2026-10-31 | Crypto (BTC) | CRITICAL | Q2 | 24.1% | _pending_ | _pending_ | _pending_ |
 | 2026-10-30 | Crypto (BTC) | CRITICAL | Q2 | 23.8% | _pending_ | _pending_ | _pending_ |
 | 2026-10-26 | Silver | CRITICAL | Q2 | 24.3% | _pending_ | _pending_ | _pending_ |
 | 2026-10-24 | Crypto (BTC) | Q4 | Q4 | 27.2% | _pending_ | _pending_ | _pending_ |
@@ -231,7 +231,7 @@ materialized as real events).
 | `USE-2026-11-25` | US Equity (SPY) | 2026-11-25 | Q2 | 26.0 | ACTIVE | 🟡 OPEN | _n/a_ |
 | `GOLD-2026-11-24` | Gold | 2026-11-24 | Q2 | 52.0 | ACTIVE | 🟡 OPEN | _n/a_ |
 | `CRYP-2026-11-21` | Crypto (BTC) | 2026-11-21 | Q1 | 15.0 | ACTIVE | 🟡 OPEN | _n/a_ |
-| `ETHE-2026-11-21` | Ethereum | 2026-11-21 | Q1 | 70.0 | ACTIVE | 🟡 OPEN | _n/a_ |
+| `ETHE-2026-11-21` | Ethereum | 2026-11-21 | Q1 | 71.0 | ACTIVE | 🟡 OPEN | _n/a_ |
 | `UKE-2026-11-01` | UK Equity (EWU) | 2026-11-01 | Q4 | 84.0 | ACTIVE | 🟡 OPEN | _n/a_ |
 | `BOND-2026-11-01` | Bonds | 2026-11-01 | Q4 | 100.0 | ACTIVE | 🟡 OPEN | _n/a_ |
 | `GERM-2026-10-03` | Germany (EWG) | 2026-10-03 | Q2 | 81.0 | ACTIVE | 🟡 OPEN | _n/a_ |
