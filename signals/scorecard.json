@@ -29,7 +29,7 @@
   "note": "Descriptive legacy >=20% drawdown / 90-calendar-day call outcomes. Success may resolve early; failure waits for all calls. Resolved-only precision is subject to informative censoring, not unconditional accuracy or event recall. Channel populations overlap; do not add their counts.",
   "source": {
     "path": "outcomes.csv",
-    "sha256_utf8_lf": "f1c0a87ba6227d546ed8bfbfe88728a579023ebed67269b955e27600d015f36a",
+    "sha256_utf8_lf": "86ae445f7824c2494e0de649d177f5280b8ed34cdccf829c8474a77ea7eaefa1",
     "latest_call_date": "2026-11-26",
     "timing_note": "Latest call date is not an outcome availability or generation time."
   },
