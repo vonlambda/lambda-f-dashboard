@@ -86,7 +86,7 @@ call_date,market,signal_type,quadrant,ticker,price_at_call,max_dd_30d,max_dd_60d
 2026-09-30,Gold,CRITICAL,Q1,GLD,380.6300,0.0658,0.1522,,pending
 2026-09-30,Silver,CRITICAL,Q1,SLV,54.3280,0.1857,0.3242,,pending
 2026-10-02,Bonds,CRITICAL,Q1,TLT,77.4200,0.0048,0.0048,,pending
-2026-10-03,Bonds,CRITICAL,Q1,TLT,77.4800,0.0000,,,pending
+2026-10-03,Bonds,CRITICAL,Q1,TLT,77.4800,0.0000,0.0000,,pending
 2026-10-07,Bonds,CRITICAL,Q3,TLT,77.1700,0.0000,,,pending
 2026-10-14,Ethereum,Q4,Q4,ETH-USD,2441.8999,0.1945,,,pending
 2026-10-15,Crypto (BTC),Q4,Q4,BTC-USD,82030.0625,0.1974,,,pending
