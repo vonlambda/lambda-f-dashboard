@@ -228,9 +228,9 @@ materialized as real events).
 | Episode | Market | Opened | Quadrant | Peak Λ% | Status | Outcome | Drawdown |
 |---------|--------|--------|----------|---------|--------|---------|----------|
 | `SILV-2026-11-25` | Silver | 2026-11-25 | Q2 | 33.0 | ACTIVE | 🟡 OPEN | _n/a_ |
-| `USE-2026-11-25` | US Equity (SPY) | 2026-11-25 | Q2 | 42.0 | ACTIVE | 🟡 OPEN | _n/a_ |
+| `USE-2026-11-25` | US Equity (SPY) | 2026-11-25 | Q2 | 46.0 | ACTIVE | 🟡 OPEN | _n/a_ |
 | `GOLD-2026-11-24` | Gold | 2026-11-24 | Q2 | 52.0 | ACTIVE | 🟡 OPEN | _n/a_ |
-| `CRYP-2026-11-21` | Crypto (BTC) | 2026-11-21 | Q1 | 88.0 | ACTIVE | 🟡 OPEN | _n/a_ |
+| `CRYP-2026-11-21` | Crypto (BTC) | 2026-11-21 | Q3 | 88.0 | ACTIVE | 🟡 OPEN | _n/a_ |
 | `ETHE-2026-11-21` | Ethereum | 2026-11-21 | Q1 | 72.0 | ACTIVE | 🟡 OPEN | _n/a_ |
 | `UKE-2026-11-01` | UK Equity (EWU) | 2026-11-01 | Q4 | 84.0 | ACTIVE | 🟡 OPEN | _n/a_ |
 | `BOND-2026-11-01` | Bonds | 2026-11-01 | Q4 | 100.0 | ACTIVE | 🟡 OPEN | _n/a_ |
