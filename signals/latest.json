@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-05T19:59:05+00:00",
-  "date": "2026-12-05",
+  "generated_at": "2026-12-06T19:58:28+00:00",
+  "date": "2026-12-06",
   "headline": {
     "regime_counts": {
       "CRITICAL": 3,
-      "ELEVATED": 3,
-      "NORMAL": 4
+      "ELEVATED": 4,
+      "NORMAL": 3
     },
     "quadrant_counts": {
       "Q4": 0,
@@ -21,10 +21,10 @@
       "label": "NORMAL"
     },
     "live_forward_detection": {
-      "true_positives": 12,
+      "true_positives": 13,
       "false_positives": 66,
-      "pending": 28,
-      "rate_pct": 15.4
+      "pending": 27,
+      "rate_pct": 16.5
     }
   },
   "markets": [
@@ -78,35 +78,35 @@
     },
     {
       "market": "Crypto (BTC)",
-      "lambda_value": 3.97,
-      "lambda_pct": 74.0,
+      "lambda_value": 3.95,
+      "lambda_pct": 70.0,
       "elevated_days": 5,
       "elevated_threshold": "p75",
-      "correlation": 0.74,
-      "correlation_pct": 44.0,
-      "reflexivity": 54.5,
+      "correlation": 0.86,
+      "correlation_pct": 81.0,
+      "reflexivity": 4.0,
       "quadrant": "Q1",
       "regime": "ELEVATED",
-      "regime_source": "L",
+      "regime_source": "LC",
       "action": "Maintain",
-      "changed_today": false,
-      "since": "2026-12-02"
+      "changed_today": true,
+      "since": "2026-12-06"
     },
     {
       "market": "Ethereum",
-      "lambda_value": 3.97,
-      "lambda_pct": 54.0,
-      "elevated_days": 4,
+      "lambda_value": 3.95,
+      "lambda_pct": 49.0,
+      "elevated_days": 3,
       "elevated_threshold": "p75",
-      "correlation": 0.79,
-      "correlation_pct": 60.0,
-      "reflexivity": 54.5,
+      "correlation": 0.88,
+      "correlation_pct": 90.0,
+      "reflexivity": 4.0,
       "quadrant": "Q1",
       "regime": "ELEVATED",
-      "regime_source": "L",
+      "regime_source": "LC",
       "action": "Maintain",
-      "changed_today": false,
-      "since": "2026-12-03"
+      "changed_today": true,
+      "since": "2026-12-06"
     },
     {
       "market": "US Equity (SPY)",
@@ -127,18 +127,18 @@
     {
       "market": "UK Equity (EWU)",
       "lambda_value": 3.86,
-      "lambda_pct": 46.0,
-      "elevated_days": null,
-      "elevated_threshold": null,
+      "lambda_pct": 47.0,
+      "elevated_days": 3,
+      "elevated_threshold": "p75",
       "correlation": 0.69,
       "correlation_pct": 62.0,
       "reflexivity": 91.5,
       "quadrant": "Q2",
-      "regime": "Normal",
-      "regime_source": null,
+      "regime": "ELEVATED",
+      "regime_source": "L",
       "action": "Monitor",
-      "changed_today": false,
-      "since": "2026-12-02"
+      "changed_today": true,
+      "since": "2026-12-06"
     },
     {
       "market": "Germany (EWG)",
