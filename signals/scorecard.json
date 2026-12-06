@@ -19,23 +19,23 @@
     },
     "all_critical_coverage_channel": {
       "episodes": 31,
-      "resolved": 22,
-      "open_censored": 9,
-      "tp": 3,
+      "resolved": 23,
+      "open_censored": 8,
+      "tp": 4,
       "fp": 19,
-      "precision_resolved_only": 0.136
+      "precision_resolved_only": 0.174
     }
   },
   "note": "Descriptive legacy >=20% drawdown / 90-calendar-day call outcomes. Success may resolve early; failure waits for all calls. Resolved-only precision is subject to informative censoring, not unconditional accuracy or event recall. Channel populations overlap; do not add their counts.",
   "source": {
     "path": "outcomes.csv",
-    "sha256_utf8_lf": "e28e463a05c4fca7c8bcb33e94f12fbbc4191456571b4d379e666a0c0763e34d",
+    "sha256_utf8_lf": "6a21a3cb553e4e949a05971006e2311f425265b6cc24cf88ac7e1925cf1c670e",
     "latest_call_date": "2026-11-26",
     "timing_note": "Latest call date is not an outcome availability or generation time."
   },
   "calls": {
     "total": 106,
-    "pending": 28
+    "pending": 27
   },
   "episodes_by_channel": {
     "Q4_precision_channel": [
@@ -214,7 +214,7 @@
         "start": "2026-09-07",
         "end": "2026-09-07",
         "n_calls": 1,
-        "outcome": "OPEN"
+        "outcome": "TP"
       },
       {
         "market": "Ethereum",
