@@ -27,7 +27,7 @@
     "watermark_date": "2026-11-04",
     "status": "ACTIVE",
     "expiry_date": "2027-01-30",
-    "normal_since": "2026-12-02"
+    "normal_since": null
   },
   "Bonds": {
     "episode_id": "BOND-2026-11-01",
@@ -87,6 +87,36 @@
     "watermark_date": "2026-12-03",
     "status": "ACTIVE",
     "expiry_date": "2027-02-23",
+    "normal_since": null
+  },
+  "Crypto (BTC)": {
+    "episode_id": "CRYP-2026-12-06",
+    "start_date": "2026-12-06",
+    "trigger_type": "LC",
+    "peak_lambda_pct": 70.0,
+    "peak_corr_pct": null,
+    "peak_reflexivity": 4.0,
+    "quadrant": "Q1",
+    "peak_date": "2026-12-06",
+    "watermark_price": 11094.78899526596,
+    "watermark_date": "2026-12-06",
+    "status": "ACTIVE",
+    "expiry_date": "2027-03-06",
+    "normal_since": null
+  },
+  "Ethereum": {
+    "episode_id": "ETHE-2026-12-06",
+    "start_date": "2026-12-06",
+    "trigger_type": "LC",
+    "peak_lambda_pct": 49.0,
+    "peak_corr_pct": null,
+    "peak_reflexivity": 4.0,
+    "quadrant": "Q1",
+    "peak_date": "2026-12-06",
+    "watermark_price": 7467.274957280606,
+    "watermark_date": "2026-12-06",
+    "status": "ACTIVE",
+    "expiry_date": "2027-03-06",
     "normal_since": null
   }
 }
