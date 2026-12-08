@@ -189,8 +189,8 @@ hard-coded numbers, no selection bias. Full ledger at
 | 2026-11-20 | Ethereum | CRITICAL | Q1 | _pending_ | _pending_ | _pending_ | _pending_ |
 | 2026-11-20 | Gold | Q4 | Q4 | _pending_ | _pending_ | _pending_ | _pending_ |
 | 2026-11-14 | UK Equity (EWU) | CRITICAL | Q2 | _pending_ | _pending_ | _pending_ | _pending_ |
-| 2026-11-08 | Ethereum | Q4 | Q4 | _pending_ | _pending_ | _pending_ | _pending_ |
-| 2026-11-07 | Ethereum | Q4 | Q4 | _pending_ | _pending_ | _pending_ | _pending_ |
+| 2026-11-08 | Ethereum | Q4 | Q4 | 37.4% | _pending_ | _pending_ | _pending_ |
+| 2026-11-07 | Ethereum | Q4 | Q4 | 40.6% | _pending_ | _pending_ | _pending_ |
 | 2026-11-01 | Crypto (BTC) | CRITICAL | Q2 | 24.9% | _pending_ | _pending_ | _pending_ |
 | 2026-10-31 | Crypto (BTC) | CRITICAL | Q2 | 24.1% | _pending_ | _pending_ | _pending_ |
 | 2026-10-30 | Crypto (BTC) | CRITICAL | Q2 | 23.8% | _pending_ | _pending_ | _pending_ |
@@ -228,6 +228,8 @@ materialized as real events).
 <!-- EPISODE_LEDGER_START -->
 | Episode | Market | Opened | Quadrant | Peak Λ% | Status | Outcome | Drawdown |
 |---------|--------|--------|----------|---------|--------|---------|----------|
+| `CRYP-2026-12-06` | Crypto (BTC) | 2026-12-06 | Q1 | 70.0 | ACTIVE | 🟡 OPEN | _n/a_ |
+| `ETHE-2026-12-06` | Ethereum | 2026-12-06 | Q1 | 49.0 | ACTIVE | 🟡 OPEN | _n/a_ |
 | `SILV-2026-11-25` | Silver | 2026-11-25 | Q2 | 33.0 | ACTIVE | 🟡 OPEN | _n/a_ |
 | `USE-2026-11-25` | US Equity (SPY) | 2026-11-25 | Q2 | 46.0 | ACTIVE | 🟡 OPEN | _n/a_ |
 | `GOLD-2026-11-24` | Gold | 2026-11-24 | Q2 | 52.0 | ACTIVE | 🟡 OPEN | _n/a_ |
@@ -241,10 +243,8 @@ materialized as real events).
 | `Gold-2026-08-04` | Gold | 2026-08-04 | Q1 | _n/a_ | RESOLVED | ⚪ FP | 4.9% |
 | `Crypto (BTC)-2026-08-01` | Crypto (BTC) | 2026-08-01 | Q4 | _n/a_ | RESOLVED | ⚪ FP | 9.1% |
 | `Ethereum-2026-08-01` | Ethereum | 2026-08-01 | Q4 | _n/a_ | RESOLVED | ⚪ FP | 0.0% |
-| `Gold-2026-07-31` | Gold | 2026-07-31 | Q1 | _n/a_ | RESOLVED | ⚪ FP | 1.3% |
-| `Ethereum-2026-07-30` | Ethereum | 2026-07-30 | Q4 | _n/a_ | RESOLVED | ⚪ FP | 3.9% |
 
-**6 open · 13 TP · 66 FP · Resolved hit-rate: 16.5% · Resolution rate: 79/106**
+**8 open · 13 TP · 66 FP · Resolved hit-rate: 16.5% · Resolution rate: 79/106**
 <!-- EPISODE_LEDGER_END -->
 
 </details>
