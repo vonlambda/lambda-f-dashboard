@@ -226,8 +226,8 @@ materialized as real events).
 <!-- EPISODE_LEDGER_START -->
 | Episode | Market | Opened | Quadrant | Peak Λ% | Status | Outcome | Drawdown |
 |---------|--------|--------|----------|---------|--------|---------|----------|
-| `CRYP-2026-12-06` | Crypto (BTC) | 2026-12-06 | Q1 | 71.0 | ACTIVE | 🟡 OPEN | _n/a_ |
-| `ETHE-2026-12-06` | Ethereum | 2026-12-06 | Q1 | 49.0 | ACTIVE | 🟡 OPEN | _n/a_ |
+| `CRYP-2026-12-06` | Crypto (BTC) | 2026-12-06 | Q3 | 83.0 | ACTIVE | 🟡 OPEN | _n/a_ |
+| `ETHE-2026-12-06` | Ethereum | 2026-12-06 | Q1 | 66.0 | ACTIVE | 🟡 OPEN | _n/a_ |
 | `SILV-2026-11-25` | Silver | 2026-11-25 | Q2 | 33.0 | ACTIVE | 🟡 OPEN | _n/a_ |
 | `USE-2026-11-25` | US Equity (SPY) | 2026-11-25 | Q2 | 47.0 | ACTIVE | 🟡 OPEN | _n/a_ |
 | `GOLD-2026-11-24` | Gold | 2026-11-24 | Q2 | 52.0 | ACTIVE | 🟡 OPEN | _n/a_ |
