@@ -12,8 +12,8 @@
     "since": "2026-12-08"
   },
   "US Equity (SPY)": {
-    "regime": "ELEVATED (C)",
-    "since": "2026-11-25"
+    "regime": "Normal",
+    "since": "2026-12-11"
   },
   "UK Equity (EWU)": {
     "regime": "ELEVATED (L)",
