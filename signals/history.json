@@ -1,8 +1,78 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-11T05:26:51+00:00",
-  "count": 213,
+  "generated_at": "2026-12-12T05:19:53+00:00",
+  "count": 214,
   "history": [
+    {
+      "date": "2026-12-12",
+      "systemic_score": 10,
+      "systemic_label": "WATCH",
+      "n_q4": 1,
+      "n_q3": 0,
+      "n_critical": 2,
+      "markets": {
+        "Commodities": {
+          "lambda_pct": 13.0,
+          "reflexivity": 87.5,
+          "quadrant": "Q2",
+          "regime": "Normal"
+        },
+        "Gold": {
+          "lambda_pct": 15.0,
+          "reflexivity": 87.5,
+          "quadrant": "Q2",
+          "regime": "ELEVATED"
+        },
+        "Silver": {
+          "lambda_pct": 48.0,
+          "reflexivity": 87.5,
+          "quadrant": "Q2",
+          "regime": "CRITICAL"
+        },
+        "Crypto (BTC)": {
+          "lambda_pct": 71.0,
+          "reflexivity": 53.5,
+          "quadrant": "Q1",
+          "regime": "ELEVATED"
+        },
+        "Ethereum": {
+          "lambda_pct": 56.0,
+          "reflexivity": 53.5,
+          "quadrant": "Q1",
+          "regime": "ELEVATED"
+        },
+        "US Equity (SPY)": {
+          "lambda_pct": 71.0,
+          "reflexivity": 87.5,
+          "quadrant": "Q2",
+          "regime": "ELEVATED"
+        },
+        "UK Equity (EWU)": {
+          "lambda_pct": 31.0,
+          "reflexivity": 87.5,
+          "quadrant": "Q2",
+          "regime": "Normal"
+        },
+        "Germany (EWG)": {
+          "lambda_pct": 19.0,
+          "reflexivity": 87.5,
+          "quadrant": "Q2",
+          "regime": "Normal"
+        },
+        "Bonds": {
+          "lambda_pct": 98.0,
+          "reflexivity": 87.5,
+          "quadrant": "Q4",
+          "regime": "CRITICAL"
+        },
+        "Emerging Markets": {
+          "lambda_pct": 8.0,
+          "reflexivity": 87.5,
+          "quadrant": "Q2",
+          "regime": "Normal"
+        }
+      }
+    },
     {
       "date": "2026-12-11",
       "systemic_score": 12,
