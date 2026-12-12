@@ -5,11 +5,11 @@ A proprietary framework for detecting institutional regime shifts before price i
 ## Live Signal (Updated Daily)
 
 <!-- LAMBDA_START -->
-🔴 **3 CRITICAL** · 🟠 **3 ELEVATED** · 🟢 **4 NORMAL**
+🔴 **2 CRITICAL** · 🟠 **4 ELEVATED** · 🟢 **4 NORMAL**
 
-🔴 **1 Q4** *(Crash Risk)* · 🟠 **1 Q3** *(Rotating)* · 🟡 **7 Q2** *(Fragile)* · 🟢 **1 Q1** *(Stable)*
+🔴 **1 Q4** *(Crash Risk)* · 🟠 **0 Q3** *(Rotating)* · 🟡 **7 Q2** *(Fragile)* · 🟢 **2 Q1** *(Stable)*
 
-🌐 **Systemic Regime Score: 12/30** — 🟠 *WATCH*
+🌐 **Systemic Regime Score: 10/30** — 🟠 *WATCH*
 
 <!-- SCORECARD_START -->
 **Episode hit rate (resolved-only): 4/23 (17%); 8 open** | Q4 channel: 2/8 (25%); 3 open | 27 calls pending | [methodology](METHODOLOGY.md) / [scorecard](signals/scorecard.json)
@@ -17,24 +17,26 @@ A proprietary framework for detecting institutional regime shifts before price i
 
 ### Δ since yesterday
 
-- 🟢 **US Equity (SPY)**: ELEVATED ↓ Normal
+- 🟠 **Gold**: CRITICAL ↓ ELEVATED
+- 🟠 **US Equity (SPY)**: Normal ↑ ELEVATED
+- 🟢 **UK Equity (EWU)**: ELEVATED ↓ Normal
 
-_Unchanged: Commodities, Gold, Silver, Crypto (BTC), Ethereum, UK Equity (EWU), Germany (EWG), Bonds, Emerging Markets._
+_Unchanged: Commodities, Silver, Crypto (BTC), Ethereum, Germany (EWG), Bonds, Emerging Markets._
 
 ### Live signal table
 
 | Market | Λ-F | Λ% | 30d Trend | Elev | Corr | C% | R | Quadrant | Regime | Action | Since |
 |--------|-----|----|-----------|------|------|----|---|----------|--------|--------|-------|
-| 🟢 Commodities | 3.29 | 12% | `▆▆▁▁▂▄▄▅▆▄▃█` | -- | 0.15 | 33% | 96 | 🟡 Q2 | Normal | Monitor | 2026-10-27 |
-| 🔴 Gold | 3.69 | 11% | `▁▁▁▁▄▆▆█▆▅▄▁` | -- | 0.38 | 99% | 96 | 🟡 Q2 | **CRITICAL** (C) | Monitor | 2026-11-25 |
-| 🔴 Silver | 3.78 | 43% | `▂▄▁▁▂▁▄▅▅▆▆█` | -- | 0.35 | 100% | 96 | 🟡 Q2 | **CRITICAL** (C) | Monitor | 2026-11-26 |
-| 🟠 Crypto (BTC) | 4.00 | 80% | `▃▂▂▂▁▁▁▄▆▇█▇` | 8d | 0.85 | 80% | 52 | 🟠 Q3 | ELEVATED (LC) | Prepare | 2026-12-08 |
-| 🟠 Ethereum | 3.98 | 59% | `▅▃▂▂▁▁▂▆▆█▇▆` | -- | 0.87 | 87% | 52 | 🟢 Q1 | ELEVATED (C) | Maintain | 2026-12-08 |
-| 🟢 🆕 US Equity (SPY) | 3.73 | 64% | `▁▁▃▅▄▄▅▆▅▄▃█` | -- | 0.41 | 69% | 96 | 🟡 Q2 | Normal | Monitor | 2026-12-11 |
-| 🟠 UK Equity (EWU) | 3.82 | 33% | `█▆▇▅▄▁▁▂▃▁▄▅` | 3d | 0.48 | 6% | 96 | 🟡 Q2 | ELEVATED (L) | Monitor | 2026-12-06 |
-| 🟢 Germany (EWG) | 3.69 | 15% | `▅▅▅█▅▄▆▆▃▁▁▃` | -- | 0.34 | 5% | 96 | 🟡 Q2 | Normal | Monitor | 2026-11-22 |
-| 🔴 Bonds | 4.10 | 96% | `▁▁▃▂▄▅█▁▃▃▁▁` | 16d* | 0.70 | 39% | 96 | 🔴 Q4 | **CRITICAL** (L) | Reduce | 2026-10-07 |
-| 🟢 Emerging Markets | 3.25 | 6% | `█▂▃▅▃▇▃▂▄▃▁▅` | -- | 0.49 | 45% | 96 | 🟡 Q2 | Normal | Monitor | 2026-09-02 |
+| 🟢 Commodities | 3.30 | 13% | `▆▃▁▁▃▄▄▆▅▃▃█` | -- | 0.14 | 30% | 88 | 🟡 Q2 | Normal | Monitor | 2026-10-27 |
+| 🟠 🆕 Gold | 3.72 | 15% | `▁▁▁▃▅▆▇█▆▅▃▁` | -- | 0.30 | 82% | 88 | 🟡 Q2 | ELEVATED (C) | Monitor | 2026-12-12 |
+| 🔴 Silver | 3.80 | 48% | `▃▂▁▂▁▂▄▄▅▆▅█` | -- | 0.27 | 90% | 88 | 🟡 Q2 | **CRITICAL** (C) | Monitor | 2026-11-26 |
+| 🟠 Crypto (BTC) | 3.96 | 71% | `▂▂▃▁▁▁▃▅▇█▇▇` | 8d | 0.86 | 81% | 54 | 🟢 Q1 | ELEVATED (LC) | Maintain | 2026-12-08 |
+| 🟠 Ethereum | 3.97 | 56% | `▄▂▂▁▁▁▃▆▇█▅▆` | -- | 0.87 | 87% | 54 | 🟢 Q1 | ELEVATED (C) | Maintain | 2026-12-08 |
+| 🟠 🆕 US Equity (SPY) | 3.77 | 71% | `▁▁▄▄▄▅▅▅▅▃▅█` | -- | 0.48 | 79% | 88 | 🟡 Q2 | ELEVATED (C) | Monitor | 2026-12-12 |
+| 🟢 🆕 UK Equity (EWU) | 3.81 | 31% | `▆▆█▅▃▁▁▄▃▂▅▅` | -- | 0.63 | 38% | 88 | 🟡 Q2 | Normal | Monitor | 2026-12-12 |
+| 🟢 Germany (EWG) | 3.72 | 19% | `▆▆█▇▅▆▇▅▂▁▃▃` | -- | 0.50 | 26% | 88 | 🟡 Q2 | Normal | Monitor | 2026-11-22 |
+| 🔴 Bonds | 4.12 | 98% | `▁▄▃▂▅█▃▂▃▃▁▃` | 17d* | 0.60 | 21% | 88 | 🔴 Q4 | **CRITICAL** (L) | Reduce | 2026-10-07 |
+| 🟢 Emerging Markets | 3.30 | 8% | `▅▁▆▁█▅▂▃▄▁▄▆` | -- | 0.53 | 51% | 88 | 🟡 Q2 | Normal | Monitor | 2026-09-02 |
 
 > **Quadrants** (patent §6.5): Q1 STABLE · Q2 FRAGILE · Q3 ROTATING · Q4 CRITICAL. Cuts at Λ-F percentile P75 and Reflexivity R≥60. *Asterisk* = reflexivity components partly unavailable.
 > **Actions** are diagnostic, not investment advice — see disclaimer at bottom of page.
