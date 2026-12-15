@@ -78,7 +78,7 @@ call_date,market,signal_type,quadrant,ticker,price_at_call,max_dd_30d,max_dd_60d
 2026-08-19,UK Equity (EWU),CRITICAL,Q1,EWU,48.1600,0.0277,0.0552,0.0552,false_positive
 2026-08-20,Bonds,CRITICAL,Q3,TLT,83.0200,0.0198,0.0635,0.0635,false_positive
 2026-09-07,Ethereum,CRITICAL,Q2,ETH-USD,2487.8999,0.0369,0.1058,0.4669,true_positive
-2026-09-14,Bonds,CRITICAL,Q3,TLT,81.1250,0.0472,0.0472,,pending
+2026-09-14,Bonds,CRITICAL,Q3,TLT,81.1250,0.0472,0.0472,0.0472,false_positive
 2026-09-23,Bonds,CRITICAL,Q3,TLT,80.5500,0.0416,0.0416,,pending
 2026-09-25,Bonds,CRITICAL,Q3,TLT,79.1850,0.0279,0.0279,,pending
 2026-09-29,Bonds,CRITICAL,Q3,TLT,78.0350,0.0143,0.0143,,pending
@@ -90,7 +90,7 @@ call_date,market,signal_type,quadrant,ticker,price_at_call,max_dd_30d,max_dd_60d
 2026-10-07,Bonds,CRITICAL,Q3,TLT,77.1700,0.0000,0.0000,,pending
 2026-10-14,Ethereum,Q4,Q4,ETH-USD,2441.8999,0.1945,0.4509,,pending
 2026-10-15,Crypto (BTC),Q4,Q4,BTC-USD,82030.0625,0.1974,0.4763,,pending
-2026-10-16,Crypto (BTC),Q4,Q4,BTC-USD,81460.0000,0.2132,,,pending
+2026-10-16,Crypto (BTC),Q4,Q4,BTC-USD,81460.0000,0.2132,0.4722,,pending
 2026-10-17,Ethereum,Q4,Q4,ETH-USD,2421.0200,0.2628,,,pending
 2026-10-17,Silver,CRITICAL,Q2,SLV,51.5100,0.1775,,,pending
 2026-10-24,Crypto (BTC),Q4,Q4,BTC-USD,79380.8516,0.2722,,,pending
@@ -100,7 +100,7 @@ call_date,market,signal_type,quadrant,ticker,price_at_call,max_dd_30d,max_dd_60d
 2026-11-01,Crypto (BTC),CRITICAL,Q2,BTC-USD,77957.9297,0.2486,,,pending
 2026-11-07,Ethereum,Q4,Q4,ETH-USD,2231.0701,0.4062,,,pending
 2026-11-08,Ethereum,Q4,Q4,ETH-USD,2227.2800,0.3739,,,pending
-2026-11-14,UK Equity (EWU),CRITICAL,Q2,EWU,47.9700,,,,pending
+2026-11-14,UK Equity (EWU),CRITICAL,Q2,EWU,47.9700,0.0597,,,pending
 2026-11-20,Ethereum,CRITICAL,Q1,ETH-USD,1604.3000,,,,pending
 2026-11-20,Gold,Q4,Q4,GLD,323.1900,,,,pending
 2026-11-25,Gold,CRITICAL,Q2,GLD,327.5100,,,,pending
