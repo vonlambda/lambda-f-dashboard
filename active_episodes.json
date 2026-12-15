@@ -87,7 +87,7 @@
     "watermark_date": "2026-12-03",
     "status": "ACTIVE",
     "expiry_date": "2027-02-23",
-    "normal_since": null
+    "normal_since": "2026-12-15"
   },
   "Crypto (BTC)": {
     "episode_id": "CRYP-2026-12-06",

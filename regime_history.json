@@ -8,12 +8,12 @@
     "since": "2026-12-12"
   },
   "Crypto (BTC)": {
-    "regime": "ELEVATED (L)",
-    "since": "2026-12-14"
+    "regime": "ELEVATED (LC)",
+    "since": "2026-12-15"
   },
   "US Equity (SPY)": {
-    "regime": "ELEVATED (C)",
-    "since": "2026-12-12"
+    "regime": "Normal",
+    "since": "2026-12-15"
   },
   "UK Equity (EWU)": {
     "regime": "Normal",
