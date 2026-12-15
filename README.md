@@ -189,7 +189,7 @@ hard-coded numbers, no selection bias. Full ledger at
 | 2026-11-25 | Gold | CRITICAL | Q2 | _pending_ | _pending_ | _pending_ | _pending_ |
 | 2026-11-20 | Ethereum | CRITICAL | Q1 | _pending_ | _pending_ | _pending_ | _pending_ |
 | 2026-11-20 | Gold | Q4 | Q4 | _pending_ | _pending_ | _pending_ | _pending_ |
-| 2026-11-14 | UK Equity (EWU) | CRITICAL | Q2 | _pending_ | _pending_ | _pending_ | _pending_ |
+| 2026-11-14 | UK Equity (EWU) | CRITICAL | Q2 | 6.0% | _pending_ | _pending_ | _pending_ |
 | 2026-11-08 | Ethereum | Q4 | Q4 | 37.4% | _pending_ | _pending_ | _pending_ |
 | 2026-11-07 | Ethereum | Q4 | Q4 | 40.6% | _pending_ | _pending_ | _pending_ |
 | 2026-11-01 | Crypto (BTC) | CRITICAL | Q2 | 24.9% | _pending_ | _pending_ | _pending_ |
@@ -199,7 +199,7 @@ hard-coded numbers, no selection bias. Full ledger at
 | 2026-10-24 | Crypto (BTC) | Q4 | Q4 | 27.2% | _pending_ | _pending_ | _pending_ |
 | 2026-10-17 | Ethereum | Q4 | Q4 | 26.3% | _pending_ | _pending_ | _pending_ |
 | 2026-10-17 | Silver | CRITICAL | Q2 | 17.8% | _pending_ | _pending_ | _pending_ |
-| 2026-10-16 | Crypto (BTC) | Q4 | Q4 | 21.3% | _pending_ | _pending_ | _pending_ |
+| 2026-10-16 | Crypto (BTC) | Q4 | Q4 | 21.3% | 47.2% | _pending_ | _pending_ |
 | 2026-10-15 | Crypto (BTC) | Q4 | Q4 | 19.7% | 47.6% | _pending_ | _pending_ |
 | 2026-10-14 | Ethereum | Q4 | Q4 | 19.4% | 45.1% | _pending_ | _pending_ |
 | 2026-10-07 | Bonds | CRITICAL | Q3 | 0.0% | 0.0% | _pending_ | _pending_ |
@@ -236,15 +236,15 @@ materialized as real events).
 | `UKE-2026-11-01` | UK Equity (EWU) | 2026-11-01 | Q4 | 84.0 | ACTIVE | 🟡 OPEN | _n/a_ |
 | `BOND-2026-11-01` | Bonds | 2026-11-01 | Q4 | 100.0 | ACTIVE | 🟡 OPEN | _n/a_ |
 | `GERM-2026-10-03` | Germany (EWG) | 2026-10-03 | Q2 | 81.0 | ACTIVE | 🟡 OPEN | _n/a_ |
+| `Bonds-2026-09-14` | Bonds | 2026-09-14 | Q3 | _n/a_ | RESOLVED | ⚪ FP | 4.7% |
 | `Ethereum-2026-09-07` | Ethereum | 2026-09-07 | Q2 | _n/a_ | RESOLVED | ✅ TP | 46.7% |
 | `Bonds-2026-08-20` | Bonds | 2026-08-20 | Q3 | _n/a_ | RESOLVED | ⚪ FP | 6.3% |
 | `UK Equity (EWU)-2026-08-19` | UK Equity (EWU) | 2026-08-19 | Q1 | _n/a_ | RESOLVED | ⚪ FP | 5.5% |
 | `Bonds-2026-08-17` | Bonds | 2026-08-17 | Q1 | _n/a_ | RESOLVED | ⚪ FP | 5.2% |
 | `Gold-2026-08-04` | Gold | 2026-08-04 | Q1 | _n/a_ | RESOLVED | ⚪ FP | 4.9% |
 | `Crypto (BTC)-2026-08-01` | Crypto (BTC) | 2026-08-01 | Q4 | _n/a_ | RESOLVED | ⚪ FP | 9.1% |
-| `Ethereum-2026-08-01` | Ethereum | 2026-08-01 | Q4 | _n/a_ | RESOLVED | ⚪ FP | 0.0% |
 
-**8 open · 13 TP · 66 FP · Resolved hit-rate: 16.5% · Resolution rate: 79/106**
+**8 open · 13 TP · 67 FP · Resolved hit-rate: 16.2% · Resolution rate: 80/106**
 <!-- EPISODE_LEDGER_END -->
 
 </details>
