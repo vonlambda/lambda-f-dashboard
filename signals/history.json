@@ -1,8 +1,78 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-15T09:38:15+00:00",
-  "count": 217,
+  "generated_at": "2026-12-16T05:39:36+00:00",
+  "count": 218,
   "history": [
+    {
+      "date": "2026-12-16",
+      "systemic_score": 10,
+      "systemic_label": "WATCH",
+      "n_q4": 1,
+      "n_q3": 0,
+      "n_critical": 1,
+      "markets": {
+        "Commodities": {
+          "lambda_pct": 17.0,
+          "reflexivity": 91.5,
+          "quadrant": "Q2",
+          "regime": "Normal"
+        },
+        "Gold": {
+          "lambda_pct": 22.0,
+          "reflexivity": 91.5,
+          "quadrant": "Q2",
+          "regime": "Normal"
+        },
+        "Silver": {
+          "lambda_pct": 45.0,
+          "reflexivity": 91.5,
+          "quadrant": "Q2",
+          "regime": "ELEVATED"
+        },
+        "Crypto (BTC)": {
+          "lambda_pct": 71.0,
+          "reflexivity": 53.0,
+          "quadrant": "Q1",
+          "regime": "ELEVATED"
+        },
+        "Ethereum": {
+          "lambda_pct": 70.0,
+          "reflexivity": 53.0,
+          "quadrant": "Q1",
+          "regime": "ELEVATED"
+        },
+        "US Equity (SPY)": {
+          "lambda_pct": 55.0,
+          "reflexivity": 91.5,
+          "quadrant": "Q2",
+          "regime": "ELEVATED"
+        },
+        "UK Equity (EWU)": {
+          "lambda_pct": 46.0,
+          "reflexivity": 91.5,
+          "quadrant": "Q2",
+          "regime": "Normal"
+        },
+        "Germany (EWG)": {
+          "lambda_pct": 34.0,
+          "reflexivity": 91.5,
+          "quadrant": "Q2",
+          "regime": "Normal"
+        },
+        "Bonds": {
+          "lambda_pct": 98.0,
+          "reflexivity": 91.5,
+          "quadrant": "Q4",
+          "regime": "CRITICAL"
+        },
+        "Emerging Markets": {
+          "lambda_pct": 8.0,
+          "reflexivity": 91.5,
+          "quadrant": "Q2",
+          "regime": "Normal"
+        }
+      }
+    },
     {
       "date": "2026-12-15",
       "systemic_score": 10,
