@@ -57,7 +57,7 @@
     "watermark_date": "2026-12-09",
     "status": "ACTIVE",
     "expiry_date": "2027-02-22",
-    "normal_since": null
+    "normal_since": "2026-12-16"
   },
   "Silver": {
     "episode_id": "SILV-2026-11-25",
@@ -87,7 +87,7 @@
     "watermark_date": "2026-12-03",
     "status": "ACTIVE",
     "expiry_date": "2027-02-23",
-    "normal_since": "2026-12-15"
+    "normal_since": null
   },
   "Crypto (BTC)": {
     "episode_id": "CRYP-2026-12-06",
