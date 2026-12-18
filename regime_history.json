@@ -32,11 +32,11 @@
     "since": "2026-09-02"
   },
   "Silver": {
-    "regime": "ELEVATED (C)",
-    "since": "2026-12-16"
+    "regime": "Normal",
+    "since": "2026-12-18"
   },
   "Ethereum": {
-    "regime": "ELEVATED (C)",
-    "since": "2026-12-08"
+    "regime": "ELEVATED (LC)",
+    "since": "2026-12-18"
   }
 }
