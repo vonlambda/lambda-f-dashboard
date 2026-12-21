@@ -185,7 +185,7 @@ hard-coded numbers, no selection bias. Full ledger at
 | 2026-11-26 | Silver | CRITICAL | Q2 | _pending_ | _pending_ | _pending_ | _pending_ |
 | 2026-11-25 | Gold | CRITICAL | Q2 | _pending_ | _pending_ | _pending_ | _pending_ |
 | 2026-11-20 | Ethereum | CRITICAL | Q1 | 18.0% | _pending_ | _pending_ | _pending_ |
-| 2026-11-20 | Gold | Q4 | Q4 | _pending_ | _pending_ | _pending_ | _pending_ |
+| 2026-11-20 | Gold | Q4 | Q4 | 0.0% | _pending_ | _pending_ | _pending_ |
 | 2026-11-14 | UK Equity (EWU) | CRITICAL | Q2 | 6.0% | _pending_ | _pending_ | _pending_ |
 | 2026-11-08 | Ethereum | Q4 | Q4 | 37.4% | _pending_ | _pending_ | _pending_ |
 | 2026-11-07 | Ethereum | Q4 | Q4 | 40.6% | _pending_ | _pending_ | _pending_ |
