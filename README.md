@@ -207,7 +207,6 @@ hard-coded numbers, no selection bias. Full ledger at
 | 2026-09-30 | Silver | CRITICAL | Q1 | 18.6% | 32.4% | _pending_ | _pending_ |
 | 2026-09-29 | Bonds | CRITICAL | Q3 | 1.4% | 1.4% | _pending_ | _pending_ |
 | 2026-09-25 | Bonds | CRITICAL | Q3 | 2.8% | 2.8% | _pending_ | _pending_ |
-| 2026-09-23 | Bonds | CRITICAL | Q3 | 4.2% | 4.2% | _pending_ | _pending_ |
 <!-- RECENT_CALLS_END -->
 
 </details>
@@ -228,20 +227,20 @@ materialized as real events).
 | `CRYP-2026-12-06` | Crypto (BTC) | 2026-12-06 | Q1 | 88.0 | ACTIVE | 🟡 OPEN | _n/a_ |
 | `ETHE-2026-12-06` | Ethereum | 2026-12-06 | Q1 | 94.0 | ACTIVE | 🟡 OPEN | _n/a_ |
 | `SILV-2026-11-25` | Silver | 2026-11-25 | Q2 | 48.0 | ACTIVE | 🟡 OPEN | _n/a_ |
-| `USE-2026-11-25` | US Equity (SPY) | 2026-11-25 | Q2 | 71.0 | ACTIVE | 🟡 OPEN | _n/a_ |
+| `USE-2026-11-25` | US Equity (SPY) | 2026-11-25 | Q1 | 71.0 | ACTIVE | 🟡 OPEN | _n/a_ |
 | `GOLD-2026-11-24` | Gold | 2026-11-24 | Q2 | 52.0 | ACTIVE | 🟡 OPEN | _n/a_ |
 | `UKE-2026-11-01` | UK Equity (EWU) | 2026-11-01 | Q4 | 84.0 | ACTIVE | 🟡 OPEN | _n/a_ |
 | `BOND-2026-11-01` | Bonds | 2026-11-01 | Q4 | 100.0 | ACTIVE | 🟡 OPEN | _n/a_ |
 | `GERM-2026-10-03` | Germany (EWG) | 2026-10-03 | Q2 | 81.0 | ACTIVE | 🟡 OPEN | _n/a_ |
+| `Bonds-2026-09-23` | Bonds | 2026-09-23 | Q3 | _n/a_ | RESOLVED | ⚪ FP | 4.2% |
 | `Bonds-2026-09-14` | Bonds | 2026-09-14 | Q3 | _n/a_ | RESOLVED | ⚪ FP | 4.7% |
 | `Ethereum-2026-09-07` | Ethereum | 2026-09-07 | Q2 | _n/a_ | RESOLVED | ✅ TP | 46.7% |
 | `Bonds-2026-08-20` | Bonds | 2026-08-20 | Q3 | _n/a_ | RESOLVED | ⚪ FP | 6.3% |
 | `UK Equity (EWU)-2026-08-19` | UK Equity (EWU) | 2026-08-19 | Q1 | _n/a_ | RESOLVED | ⚪ FP | 5.5% |
 | `Bonds-2026-08-17` | Bonds | 2026-08-17 | Q1 | _n/a_ | RESOLVED | ⚪ FP | 5.2% |
 | `Gold-2026-08-04` | Gold | 2026-08-04 | Q1 | _n/a_ | RESOLVED | ⚪ FP | 4.9% |
-| `Crypto (BTC)-2026-08-01` | Crypto (BTC) | 2026-08-01 | Q4 | _n/a_ | RESOLVED | ⚪ FP | 9.1% |
 
-**8 open · 13 TP · 67 FP · Resolved hit-rate: 16.2% · Resolution rate: 80/106**
+**8 open · 13 TP · 68 FP · Resolved hit-rate: 16.0% · Resolution rate: 81/106**
 <!-- EPISODE_LEDGER_END -->
 
 </details>
