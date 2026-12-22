@@ -1,19 +1,4 @@
 {
-  "Germany (EWG)": {
-    "episode_id": "GERM-2026-10-03",
-    "start_date": "2026-10-03",
-    "trigger_type": "L",
-    "peak_lambda_pct": 81.0,
-    "peak_corr_pct": null,
-    "peak_reflexivity": 94.0,
-    "quadrant": "Q2",
-    "peak_date": "2026-10-09",
-    "watermark_price": 64.0,
-    "watermark_date": "2026-11-04",
-    "status": "ACTIVE",
-    "expiry_date": "2027-01-01",
-    "normal_since": "2026-11-22"
-  },
   "UK Equity (EWU)": {
     "episode_id": "UKE-2026-11-01",
     "start_date": "2026-11-01",
