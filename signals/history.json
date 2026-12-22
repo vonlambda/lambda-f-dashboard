@@ -1,8 +1,78 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-21T20:53:06+00:00",
-  "count": 223,
+  "generated_at": "2026-12-22T18:52:34+00:00",
+  "count": 224,
   "history": [
+    {
+      "date": "2026-12-22",
+      "systemic_score": 2,
+      "systemic_label": "CALM",
+      "n_q4": 0,
+      "n_q3": 1,
+      "n_critical": 1,
+      "markets": {
+        "Commodities": {
+          "lambda_pct": 20.0,
+          "reflexivity": 44.0,
+          "quadrant": "Q1",
+          "regime": "Normal"
+        },
+        "Gold": {
+          "lambda_pct": 42.0,
+          "reflexivity": 44.0,
+          "quadrant": "Q1",
+          "regime": "Normal"
+        },
+        "Silver": {
+          "lambda_pct": 54.0,
+          "reflexivity": 44.0,
+          "quadrant": "Q1",
+          "regime": "Normal"
+        },
+        "Crypto (BTC)": {
+          "lambda_pct": 38.0,
+          "reflexivity": 56.0,
+          "quadrant": "Q1",
+          "regime": "ELEVATED"
+        },
+        "Ethereum": {
+          "lambda_pct": 39.0,
+          "reflexivity": 56.0,
+          "quadrant": "Q1",
+          "regime": "ELEVATED"
+        },
+        "US Equity (SPY)": {
+          "lambda_pct": 53.0,
+          "reflexivity": 44.0,
+          "quadrant": "Q1",
+          "regime": "ELEVATED"
+        },
+        "UK Equity (EWU)": {
+          "lambda_pct": 31.0,
+          "reflexivity": 44.0,
+          "quadrant": "Q1",
+          "regime": "Normal"
+        },
+        "Germany (EWG)": {
+          "lambda_pct": 25.0,
+          "reflexivity": 44.0,
+          "quadrant": "Q1",
+          "regime": "Normal"
+        },
+        "Bonds": {
+          "lambda_pct": 94.0,
+          "reflexivity": 44.0,
+          "quadrant": "Q3",
+          "regime": "CRITICAL"
+        },
+        "Emerging Markets": {
+          "lambda_pct": 9.0,
+          "reflexivity": 44.0,
+          "quadrant": "Q1",
+          "regime": "Normal"
+        }
+      }
+    },
     {
       "date": "2026-12-21",
       "systemic_score": 2,
