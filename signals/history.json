@@ -1,8 +1,78 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-22T18:52:34+00:00",
-  "count": 224,
+  "generated_at": "2026-12-23T18:45:51+00:00",
+  "count": 225,
   "history": [
+    {
+      "date": "2026-12-23",
+      "systemic_score": 2,
+      "systemic_label": "CALM",
+      "n_q4": 0,
+      "n_q3": 1,
+      "n_critical": 1,
+      "markets": {
+        "Commodities": {
+          "lambda_pct": 17.0,
+          "reflexivity": 35.0,
+          "quadrant": "Q1",
+          "regime": "Normal"
+        },
+        "Gold": {
+          "lambda_pct": 37.0,
+          "reflexivity": 35.0,
+          "quadrant": "Q1",
+          "regime": "ELEVATED"
+        },
+        "Silver": {
+          "lambda_pct": 52.0,
+          "reflexivity": 35.0,
+          "quadrant": "Q1",
+          "regime": "ELEVATED"
+        },
+        "Crypto (BTC)": {
+          "lambda_pct": 34.0,
+          "reflexivity": 55.0,
+          "quadrant": "Q1",
+          "regime": "ELEVATED"
+        },
+        "Ethereum": {
+          "lambda_pct": 36.0,
+          "reflexivity": 55.0,
+          "quadrant": "Q1",
+          "regime": "ELEVATED"
+        },
+        "US Equity (SPY)": {
+          "lambda_pct": 48.0,
+          "reflexivity": 35.0,
+          "quadrant": "Q1",
+          "regime": "ELEVATED"
+        },
+        "UK Equity (EWU)": {
+          "lambda_pct": 28.0,
+          "reflexivity": 35.0,
+          "quadrant": "Q1",
+          "regime": "Normal"
+        },
+        "Germany (EWG)": {
+          "lambda_pct": 27.0,
+          "reflexivity": 35.0,
+          "quadrant": "Q1",
+          "regime": "Normal"
+        },
+        "Bonds": {
+          "lambda_pct": 92.0,
+          "reflexivity": 35.0,
+          "quadrant": "Q3",
+          "regime": "CRITICAL"
+        },
+        "Emerging Markets": {
+          "lambda_pct": 11.0,
+          "reflexivity": 35.0,
+          "quadrant": "Q1",
+          "regime": "Normal"
+        }
+      }
+    },
     {
       "date": "2026-12-22",
       "systemic_score": 2,
