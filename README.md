@@ -197,7 +197,7 @@ hard-coded numbers, no selection bias. Full ledger at
 | 2026-10-31 | Crypto (BTC) | CRITICAL | Q2 | 24.1% | _pending_ | _pending_ | _pending_ |
 | 2026-10-30 | Crypto (BTC) | CRITICAL | Q2 | 23.8% | _pending_ | _pending_ | _pending_ |
 | 2026-10-26 | Silver | CRITICAL | Q2 | 24.3% | _pending_ | _pending_ | _pending_ |
-| 2026-10-24 | Crypto (BTC) | Q4 | Q4 | 27.2% | _pending_ | _pending_ | _pending_ |
+| 2026-10-24 | Crypto (BTC) | Q4 | Q4 | 27.2% | 46.8% | _pending_ | _pending_ |
 | 2026-10-17 | Ethereum | Q4 | Q4 | 26.3% | 44.7% | _pending_ | _pending_ |
 | 2026-10-17 | Silver | CRITICAL | Q2 | 17.8% | 28.5% | _pending_ | _pending_ |
 | 2026-10-16 | Crypto (BTC) | Q4 | Q4 | 21.3% | 47.2% | _pending_ | _pending_ |
@@ -235,7 +235,6 @@ materialized as real events).
 | `GOLD-2026-11-24` | Gold | 2026-11-24 | Q2 | 52.0 | ACTIVE | 🟡 OPEN | _n/a_ |
 | `UKE-2026-11-01` | UK Equity (EWU) | 2026-11-01 | Q4 | 84.0 | ACTIVE | 🟡 OPEN | _n/a_ |
 | `BOND-2026-11-01` | Bonds | 2026-11-01 | Q4 | 100.0 | ACTIVE | 🟡 OPEN | _n/a_ |
-| `GERM-2026-10-03` | Germany (EWG) | 2026-10-03 | Q2 | 81.0 | ACTIVE | 🟡 OPEN | _n/a_ |
 | `Bonds-2026-09-23` | Bonds | 2026-09-23 | Q3 | _n/a_ | RESOLVED | ⚪ FP | 4.2% |
 | `Bonds-2026-09-14` | Bonds | 2026-09-14 | Q3 | _n/a_ | RESOLVED | ⚪ FP | 4.7% |
 | `Ethereum-2026-09-07` | Ethereum | 2026-09-07 | Q2 | _n/a_ | RESOLVED | ✅ TP | 46.7% |
@@ -243,8 +242,9 @@ materialized as real events).
 | `UK Equity (EWU)-2026-08-19` | UK Equity (EWU) | 2026-08-19 | Q1 | _n/a_ | RESOLVED | ⚪ FP | 5.5% |
 | `Bonds-2026-08-17` | Bonds | 2026-08-17 | Q1 | _n/a_ | RESOLVED | ⚪ FP | 5.2% |
 | `Gold-2026-08-04` | Gold | 2026-08-04 | Q1 | _n/a_ | RESOLVED | ⚪ FP | 4.9% |
+| `Crypto (BTC)-2026-08-01` | Crypto (BTC) | 2026-08-01 | Q4 | _n/a_ | RESOLVED | ⚪ FP | 9.1% |
 
-**8 open · 13 TP · 68 FP · Resolved hit-rate: 16.0% · Resolution rate: 81/106**
+**7 open · 13 TP · 68 FP · Resolved hit-rate: 16.0% · Resolution rate: 81/106**
 <!-- EPISODE_LEDGER_END -->
 
 </details>
