@@ -4,8 +4,8 @@
     "since": "2026-10-27"
   },
   "Gold": {
-    "regime": "ELEVATED (C)",
-    "since": "2026-12-23"
+    "regime": "**CRITICAL** (C)",
+    "since": "2026-12-24"
   },
   "Crypto (BTC)": {
     "regime": "ELEVATED (LC)",
@@ -32,8 +32,8 @@
     "since": "2026-09-02"
   },
   "Silver": {
-    "regime": "ELEVATED (C)",
-    "since": "2026-12-23"
+    "regime": "**CRITICAL** (C)",
+    "since": "2026-12-24"
   },
   "Ethereum": {
     "regime": "ELEVATED (LC)",
