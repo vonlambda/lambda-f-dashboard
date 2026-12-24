@@ -5,38 +5,37 @@ A proprietary framework for detecting institutional regime shifts before price i
 ## Live Signal (Updated Daily)
 
 <!-- LAMBDA_START -->
-🔴 **1 CRITICAL** · 🟠 **5 ELEVATED** · 🟢 **4 NORMAL**
+🔴 **3 CRITICAL** · 🟠 **3 ELEVATED** · 🟢 **4 NORMAL**
 
 🔴 **0 Q4** *(Crash Risk)* · 🟠 **1 Q3** *(Rotating)* · 🟡 **0 Q2** *(Fragile)* · 🟢 **9 Q1** *(Stable)*
 
 🌐 **Systemic Regime Score: 2/30** — 🟢 *CALM*
 
 <!-- SCORECARD_START -->
-**Episode hit rate (resolved-only): 4/23 (17%); 8 open** | Q4 channel: 2/8 (25%); 3 open | 25 calls pending | [methodology](METHODOLOGY.md) / [scorecard](signals/scorecard.json)
+**Episode hit rate (resolved-only): 4/23 (17%); 8 open** | Q4 channel: 2/8 (25%); 3 open | 26 calls pending | [methodology](METHODOLOGY.md) / [scorecard](signals/scorecard.json)
 <!-- SCORECARD_END -->
 
 ### Δ since yesterday
 
-- 🟠 **Gold**: Normal ↑ ELEVATED
-- 🟠 **Silver**: Normal ↑ ELEVATED
-- 🟠 **Crypto (BTC)**: ELEVATED → ELEVATED
+- 🔴 **Gold**: ELEVATED ↑ CRITICAL
+- 🔴 **Silver**: ELEVATED ↑ CRITICAL
 
-_Unchanged: Commodities, Ethereum, US Equity (SPY), UK Equity (EWU), Germany (EWG), Bonds, Emerging Markets._
+_Unchanged: Commodities, Crypto (BTC), Ethereum, US Equity (SPY), UK Equity (EWU), Germany (EWG), Bonds, Emerging Markets._
 
 ### Live signal table
 
 | Market | Λ-F | Λ% | 30d Trend | Elev | Corr | C% | R | Quadrant | Regime | Action | Since |
 |--------|-----|----|-----------|------|------|----|---|----------|--------|--------|-------|
-| 🟢 Commodities | 3.32 | 17% | `▁▂▂▃▄▂▁▃▄▇▆█` | -- | 0.09 | 17% | 35 | 🟢 Q1 | Normal | Maintain | 2026-10-27 |
-| 🟠 🆕 Gold | 3.83 | 37% | `▄▆▆█▆▆▅▂▁▁▁▃` | -- | 0.29 | 78% | 35 | 🟢 Q1 | ELEVATED (C) | Maintain | 2026-12-23 |
-| 🟠 🆕 Silver | 3.82 | 52% | `▁▁▃▃▃▄▄▄▅▅▆█` | -- | 0.26 | 87% | 35 | 🟢 Q1 | ELEVATED (C) | Maintain | 2026-12-23 |
-| 🟠 🆕 Crypto (BTC) | 3.80 | 34% | `▁▅▆▇▇▆▆█▆▅▅▃` | 9d | 0.84 | 75% | 55 | 🟢 Q1 | ELEVATED (LC) | Maintain | 2026-12-23 |
-| 🟠 Ethereum | 3.90 | 36% | `▁▆▆█▄▅▄▆▅▆▇▆` | 3d | 0.86 | 81% | 55 | 🟢 Q1 | ELEVATED (LC) | Maintain | 2026-12-18 |
-| 🟠 US Equity (SPY) | 3.66 | 48% | `▁▂▃▄▃▁▁▄▅▆█▇` | -- | 0.51 | 80% | 35 | 🟢 Q1 | ELEVATED (C) | Maintain | 2026-12-16 |
-| 🟢 UK Equity (EWU) | 3.81 | 28% | `▅▁▁▂▄▁▄▇█▆▅▆` | -- | 0.67 | 55% | 35 | 🟢 Q1 | Normal | Maintain | 2026-12-12 |
-| 🟢 Germany (EWG) | 3.75 | 27% | `▆▅▇█▃▁▁▆▂▄▃▇` | -- | 0.55 | 38% | 35 | 🟢 Q1 | Normal | Maintain | 2026-11-22 |
-| 🔴 Bonds | 4.07 | 92% | `▄▅█▁▃▃▂▁▁▁▅▅` | 18d* | 0.47 | 3% | 35 | 🟠 Q3 | **CRITICAL** (L) | Prepare | 2026-10-07 |
-| 🟢 Emerging Markets | 3.35 | 11% | `▂▅▂▂▃▂▁▄▃▄▄█` | -- | 0.56 | 57% | 35 | 🟢 Q1 | Normal | Maintain | 2026-09-02 |
+| 🟢 Commodities | 3.33 | 17% | `▁▁▁▃▃▁▁▂▆▆▆█` | -- | 0.09 | 18% | 23 | 🟢 Q1 | Normal | Maintain | 2026-10-27 |
+| 🔴 🆕 Gold | 3.84 | 38% | `▆▆▇█▆▆▃▂▁▁▁▄` | -- | 0.32 | 90% | 23 | 🟢 Q1 | **CRITICAL** (C) | Maintain | 2026-12-24 |
+| 🔴 🆕 Silver | 3.79 | 44% | `▁▁▃▃▄▄▃▅▅▅▇█` | -- | 0.29 | 97% | 23 | 🟢 Q1 | **CRITICAL** (C) | Maintain | 2026-12-24 |
+| 🟠 Crypto (BTC) | 3.84 | 44% | `▁▄▇▇▆▅▆█▅▄▅▁` | 9d | 0.85 | 77% | 56 | 🟢 Q1 | ELEVATED (LC) | Maintain | 2026-12-23 |
+| 🟠 Ethereum | 3.95 | 50% | `▁▂▅▃▁▁▁▃▂▄█▁` | 3d | 0.86 | 84% | 56 | 🟢 Q1 | ELEVATED (LC) | Maintain | 2026-12-18 |
+| 🟠 US Equity (SPY) | 3.66 | 49% | `▁▂▃▃▂▁▂▄▄▆█▆` | -- | 0.51 | 80% | 23 | 🟢 Q1 | ELEVATED (C) | Maintain | 2026-12-16 |
+| 🟢 UK Equity (EWU) | 3.85 | 45% | `▃▁▁▄▃▂▅█▆▆▅▆` | -- | 0.68 | 58% | 23 | 🟢 Q1 | Normal | Maintain | 2026-12-12 |
+| 🟢 Germany (EWG) | 3.83 | 50% | `▆▆█▆▂▁▄▄▃▃▄▇` | -- | 0.54 | 35% | 23 | 🟢 Q1 | Normal | Maintain | 2026-11-22 |
+| 🔴 Bonds | 4.06 | 89% | `▆█▄▂▄▃▁▂▁▄▆▅` | 18d* | 0.49 | 5% | 23 | 🟠 Q3 | **CRITICAL** (L) | Prepare | 2026-10-07 |
+| 🟢 Emerging Markets | 3.38 | 11% | `▄▃▁▂▂▁▂▂▃▂▆█` | -- | 0.50 | 47% | 23 | 🟢 Q1 | Normal | Maintain | 2026-09-02 |
 
 > **Quadrants** (patent §6.5): Q1 STABLE · Q2 FRAGILE · Q3 ROTATING · Q4 CRITICAL. Cuts at Λ-F percentile P75 and Reflexivity R≥60. *Asterisk* = reflexivity components partly unavailable.
 > **Actions** are diagnostic, not investment advice — see disclaimer at bottom of page.
