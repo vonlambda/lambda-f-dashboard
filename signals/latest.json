@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-25T18:26:20+00:00",
-  "date": "2026-12-25",
+  "generated_at": "2026-12-26T17:26:42+00:00",
+  "date": "2026-12-26",
   "headline": {
     "regime_counts": {
       "CRITICAL": 2,
@@ -57,13 +57,13 @@
       "regime": "ELEVATED",
       "regime_source": "C",
       "action": "Maintain",
-      "changed_today": true,
+      "changed_today": false,
       "since": "2026-12-25"
     },
     {
       "market": "Silver",
       "lambda_value": 3.71,
-      "lambda_pct": 28.0,
+      "lambda_pct": 29.0,
       "elevated_days": null,
       "elevated_threshold": null,
       "correlation": 0.28,
@@ -78,12 +78,12 @@
     },
     {
       "market": "Crypto (BTC)",
-      "lambda_value": 3.88,
-      "lambda_pct": 52.0,
-      "elevated_days": 8,
+      "lambda_value": 3.86,
+      "lambda_pct": 48.0,
+      "elevated_days": 9,
       "elevated_threshold": "p75",
       "correlation": 0.85,
-      "correlation_pct": 78.0,
+      "correlation_pct": 80.0,
       "reflexivity": 57.5,
       "quadrant": "Q1",
       "regime": "ELEVATED",
@@ -94,12 +94,12 @@
     },
     {
       "market": "Ethereum",
-      "lambda_value": 3.99,
-      "lambda_pct": 62.0,
+      "lambda_value": 3.97,
+      "lambda_pct": 55.0,
       "elevated_days": 3,
       "elevated_threshold": "p75",
-      "correlation": 0.87,
-      "correlation_pct": 85.0,
+      "correlation": 0.88,
+      "correlation_pct": 89.0,
       "reflexivity": 57.5,
       "quadrant": "Q1",
       "regime": "ELEVATED",
@@ -111,7 +111,7 @@
     {
       "market": "US Equity (SPY)",
       "lambda_value": 3.66,
-      "lambda_pct": 47.0,
+      "lambda_pct": 48.0,
       "elevated_days": null,
       "elevated_threshold": null,
       "correlation": 0.51,
@@ -143,7 +143,7 @@
     {
       "market": "Germany (EWG)",
       "lambda_value": 3.81,
-      "lambda_pct": 43.0,
+      "lambda_pct": 44.0,
       "elevated_days": null,
       "elevated_threshold": null,
       "correlation": 0.56,
@@ -159,7 +159,7 @@
     {
       "market": "Bonds",
       "lambda_value": 4.06,
-      "lambda_pct": 90.0,
+      "lambda_pct": 91.0,
       "elevated_days": 19,
       "elevated_threshold": "p90",
       "correlation": 0.5,
