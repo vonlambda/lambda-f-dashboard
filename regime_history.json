@@ -8,8 +8,8 @@
     "since": "2026-12-25"
   },
   "Crypto (BTC)": {
-    "regime": "ELEVATED (LC)",
-    "since": "2026-12-23"
+    "regime": "ELEVATED (L)",
+    "since": "2026-12-27"
   },
   "US Equity (SPY)": {
     "regime": "ELEVATED (C)",
@@ -36,7 +36,7 @@
     "since": "2026-12-24"
   },
   "Ethereum": {
-    "regime": "ELEVATED (LC)",
-    "since": "2026-12-18"
+    "regime": "ELEVATED (L)",
+    "since": "2026-12-27"
   }
 }
