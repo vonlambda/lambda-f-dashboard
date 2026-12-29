@@ -4,8 +4,8 @@
     "since": "2026-10-27"
   },
   "Gold": {
-    "regime": "ELEVATED (C)",
-    "since": "2026-12-25"
+    "regime": "Normal",
+    "since": "2026-12-29"
   },
   "Crypto (BTC)": {
     "regime": "ELEVATED (L)",
@@ -16,8 +16,8 @@
     "since": "2026-12-16"
   },
   "UK Equity (EWU)": {
-    "regime": "Normal",
-    "since": "2026-12-12"
+    "regime": "ELEVATED (C)",
+    "since": "2026-12-29"
   },
   "Germany (EWG)": {
     "regime": "Normal",
@@ -32,8 +32,8 @@
     "since": "2026-09-02"
   },
   "Silver": {
-    "regime": "**CRITICAL** (C)",
-    "since": "2026-12-24"
+    "regime": "ELEVATED (C)",
+    "since": "2026-12-29"
   },
   "Ethereum": {
     "regime": "ELEVATED (L)",
