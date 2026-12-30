@@ -194,7 +194,7 @@ hard-coded numbers, no selection bias. Full ledger at
 | 2026-11-08 | Ethereum | Q4 | Q4 | 37.4% | _pending_ | _pending_ | _pending_ |
 | 2026-11-07 | Ethereum | Q4 | Q4 | 40.6% | _pending_ | _pending_ | _pending_ |
 | 2026-11-01 | Crypto (BTC) | CRITICAL | Q2 | 24.9% | _pending_ | _pending_ | _pending_ |
-| 2026-10-31 | Crypto (BTC) | CRITICAL | Q2 | 24.1% | _pending_ | _pending_ | _pending_ |
+| 2026-10-31 | Crypto (BTC) | CRITICAL | Q2 | 24.1% | 44.5% | _pending_ | _pending_ |
 | 2026-10-30 | Crypto (BTC) | CRITICAL | Q2 | 23.8% | 44.3% | _pending_ | _pending_ |
 | 2026-10-26 | Silver | CRITICAL | Q2 | 24.3% | 24.3% | _pending_ | _pending_ |
 | 2026-10-24 | Crypto (BTC) | Q4 | Q4 | 27.2% | 46.8% | _pending_ | _pending_ |
