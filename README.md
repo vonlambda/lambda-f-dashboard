@@ -193,7 +193,7 @@ hard-coded numbers, no selection bias. Full ledger at
 | 2026-11-14 | UK Equity (EWU) | CRITICAL | Q2 | 6.0% | _pending_ | _pending_ | _pending_ |
 | 2026-11-08 | Ethereum | Q4 | Q4 | 37.4% | _pending_ | _pending_ | _pending_ |
 | 2026-11-07 | Ethereum | Q4 | Q4 | 40.6% | _pending_ | _pending_ | _pending_ |
-| 2026-11-01 | Crypto (BTC) | CRITICAL | Q2 | 24.9% | _pending_ | _pending_ | _pending_ |
+| 2026-11-01 | Crypto (BTC) | CRITICAL | Q2 | 24.9% | 45.0% | _pending_ | _pending_ |
 | 2026-10-31 | Crypto (BTC) | CRITICAL | Q2 | 24.1% | 44.5% | _pending_ | _pending_ |
 | 2026-10-30 | Crypto (BTC) | CRITICAL | Q2 | 23.8% | 44.3% | _pending_ | _pending_ |
 | 2026-10-26 | Silver | CRITICAL | Q2 | 24.3% | 24.3% | _pending_ | _pending_ |
@@ -205,7 +205,6 @@ hard-coded numbers, no selection bias. Full ledger at
 | 2026-10-14 | Ethereum | Q4 | Q4 | 19.4% | 45.1% | _pending_ | _pending_ |
 | 2026-10-07 | Bonds | CRITICAL | Q3 | 0.0% | 0.0% | _pending_ | _pending_ |
 | 2026-10-03 | Bonds | CRITICAL | Q1 | 0.0% | 0.0% | _pending_ | _pending_ |
-| 2026-10-02 | Bonds | CRITICAL | Q1 | 0.5% | 0.5% | _pending_ | _pending_ |
 <!-- RECENT_CALLS_END -->
 
 </details>
@@ -230,6 +229,7 @@ materialized as real events).
 | `GOLD-2026-11-24` | Gold | 2026-11-24 | Q1 | 52.0 | ACTIVE | 🟡 OPEN | _n/a_ |
 | `UKE-2026-11-01` | UK Equity (EWU) | 2026-11-01 | Q4 | 84.0 | ACTIVE | 🟡 OPEN | _n/a_ |
 | `BOND-2026-11-01` | Bonds | 2026-11-01 | Q4 | 100.0 | ACTIVE | 🟡 OPEN | _n/a_ |
+| `Bonds-2026-10-02` | Bonds | 2026-10-02 | Q1 | _n/a_ | RESOLVED | ⚪ FP | 0.5% |
 | `Bonds-2026-09-30` | Bonds | 2026-09-30 | Q1 | _n/a_ | RESOLVED | ⚪ FP | 0.9% |
 | `Gold-2026-09-30` | Gold | 2026-09-30 | Q1 | _n/a_ | RESOLVED | ⚪ FP | 15.2% |
 | `Silver-2026-09-30` | Silver | 2026-09-30 | Q1 | _n/a_ | RESOLVED | ✅ TP | 32.4% |
@@ -237,9 +237,8 @@ materialized as real events).
 | `Bonds-2026-09-25` | Bonds | 2026-09-25 | Q3 | _n/a_ | RESOLVED | ⚪ FP | 2.8% |
 | `Bonds-2026-09-23` | Bonds | 2026-09-23 | Q3 | _n/a_ | RESOLVED | ⚪ FP | 4.2% |
 | `Bonds-2026-09-14` | Bonds | 2026-09-14 | Q3 | _n/a_ | RESOLVED | ⚪ FP | 4.7% |
-| `Ethereum-2026-09-07` | Ethereum | 2026-09-07 | Q2 | _n/a_ | RESOLVED | ✅ TP | 46.7% |
 
-**7 open · 14 TP · 72 FP · Resolved hit-rate: 16.3% · Resolution rate: 86/108**
+**7 open · 14 TP · 73 FP · Resolved hit-rate: 16.1% · Resolution rate: 87/108**
 <!-- EPISODE_LEDGER_END -->
 
 </details>
