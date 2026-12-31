@@ -5,36 +5,36 @@ A proprietary framework for detecting institutional regime shifts before price i
 ## Live Signal (Updated Daily)
 
 <!-- LAMBDA_START -->
-🔴 **1 CRITICAL** · 🟠 **4 ELEVATED** · 🟢 **5 NORMAL**
+🔴 **1 CRITICAL** · 🟠 **5 ELEVATED** · 🟢 **4 NORMAL**
 
-🔴 **0 Q4** *(Crash Risk)* · 🟠 **1 Q3** *(Rotating)* · 🟡 **0 Q2** *(Fragile)* · 🟢 **9 Q1** *(Stable)*
+🔴 **0 Q4** *(Crash Risk)* · 🟠 **0 Q3** *(Rotating)* · 🟡 **0 Q2** *(Fragile)* · 🟢 **10 Q1** *(Stable)*
 
-🌐 **Systemic Regime Score: 2/30** — 🟢 *CALM*
+🌐 **Systemic Regime Score: 0/30** — 🟢 *CALM*
 
 <!-- SCORECARD_START -->
-**Episode hit rate (resolved-only): 5/25 (20%); 6 open** | Q4 channel: 2/8 (25%); 3 open | 22 calls pending | [methodology](METHODOLOGY.md) / [scorecard](signals/scorecard.json)
+**Episode hit rate (resolved-only): 5/25 (20%); 6 open** | Q4 channel: 2/8 (25%); 3 open | 21 calls pending | [methodology](METHODOLOGY.md) / [scorecard](signals/scorecard.json)
 <!-- SCORECARD_END -->
 
 ### Δ since yesterday
 
-- 🟢 **Silver**: ELEVATED ↓ Normal
+- 🟠 **Germany (EWG)**: Normal ↑ ELEVATED
 
-_Unchanged: Commodities, Gold, Crypto (BTC), Ethereum, US Equity (SPY), UK Equity (EWU), Germany (EWG), Bonds, Emerging Markets._
+_Unchanged: Commodities, Gold, Silver, Crypto (BTC), Ethereum, US Equity (SPY), UK Equity (EWU), Bonds, Emerging Markets._
 
 ### Live signal table
 
 | Market | Λ-F | Λ% | 30d Trend | Elev | Corr | C% | R | Quadrant | Regime | Action | Since |
 |--------|-----|----|-----------|------|------|----|---|----------|--------|--------|-------|
-| 🟢 Commodities | 3.24 | 7% | `▂▂▃▂▁▃▄▇▆▆█▇` | -- | 0.18 | 51% | 42 | 🟢 Q1 | Normal | Maintain | 2026-10-27 |
-| 🟢 Gold | 3.62 | 5% | `▆█▆▆▅▂▁▁▁▂▃▃` | -- | 0.24 | 57% | 42 | 🟢 Q1 | Normal | Maintain | 2026-12-29 |
-| 🟢 🆕 Silver | 3.62 | 13% | `▁▁▁▃▂▃▄▄▆▇█▆` | -- | 0.23 | 75% | 42 | 🟢 Q1 | Normal | Maintain | 2026-12-30 |
-| 🟠 Crypto (BTC) | 3.86 | 47% | `▇▆▆▆█▅▅▆▅▁▁▂` | 7d | 0.66 | 24% | 55 | 🟢 Q1 | ELEVATED (L) | Maintain | 2026-12-27 |
-| 🟠 Ethereum | 3.92 | 42% | `▄▂▂▃▄▃▄▇█▂▁▂` | 3d | 0.74 | 43% | 55 | 🟢 Q1 | ELEVATED (L) | Maintain | 2026-12-27 |
-| 🟠 US Equity (SPY) | 3.64 | 44% | `▂▃▃▁▁▄▄▅▇█▆▅` | -- | 0.56 | 85% | 42 | 🟢 Q1 | ELEVATED (C) | Maintain | 2026-12-16 |
-| 🟠 UK Equity (EWU) | 3.86 | 51% | `▁▂▄▁▄▇▇▆▅▆█▇` | -- | 0.75 | 82% | 42 | 🟢 Q1 | ELEVATED (C) | Maintain | 2026-12-29 |
-| 🟢 Germany (EWG) | 3.75 | 28% | `▆▆▃▁▁▅▂▃▂▅█▆` | -- | 0.64 | 69% | 42 | 🟢 Q1 | Normal | Maintain | 2026-11-22 |
-| 🔴 Bonds | 4.02 | 82% | `█▁▃▃▂▁▁▁▅▆▆▃` | 18d* | 0.46 | 3% | 42 | 🟠 Q3 | **CRITICAL** (L) | Prepare | 2026-10-07 |
-| 🟢 Emerging Markets | 3.46 | 12% | `▁▁▂▂▁▃▂▂▃▄▅█` | -- | 0.49 | 46% | 42 | 🟢 Q1 | Normal | Maintain | 2026-09-02 |
+| 🟢 Commodities | 3.23 | 7% | `▁▃▂▁▁▂▆▆▆▆█▅` | -- | 0.18 | 52% | 52 | 🟢 Q1 | Normal | Maintain | 2026-10-27 |
+| 🟢 Gold | 3.62 | 4% | `▇█▆▆▃▂▁▁▁▃▃▂` | -- | 0.26 | 69% | 52 | 🟢 Q1 | Normal | Maintain | 2026-12-29 |
+| 🟢 Silver | 3.61 | 11% | `▁▁▂▂▁▃▄▄▇▇█▄` | -- | 0.21 | 65% | 52 | 🟢 Q1 | Normal | Maintain | 2026-12-30 |
+| 🟠 Crypto (BTC) | 3.93 | 66% | `▇▆▅█▆▅▅▆▃▁▁▂` | 6d | 0.67 | 26% | 60 | 🟢 Q1 | ELEVATED (L) | Maintain | 2026-12-27 |
+| 🟠 Ethereum | 3.94 | 48% | `▂▃▂▄▃▄▄█▄▁▁▂` | 3d | 0.74 | 44% | 60 | 🟢 Q1 | ELEVATED (L) | Maintain | 2026-12-27 |
+| 🟠 US Equity (SPY) | 3.64 | 46% | `▃▃▂▁▂▄▄▆█▆▆▅` | -- | 0.54 | 83% | 52 | 🟢 Q1 | ELEVATED (C) | Maintain | 2026-12-16 |
+| 🟠 UK Equity (EWU) | 3.83 | 38% | `▁▄▃▂▅▇▆▅▅▆█▆` | -- | 0.77 | 90% | 52 | 🟢 Q1 | ELEVATED (C) | Maintain | 2026-12-29 |
+| 🟠 🆕 Germany (EWG) | 3.66 | 7% | `▇▅▂▁▄▄▃▃▄▇█▆` | -- | 0.66 | 77% | 52 | 🟢 Q1 | ELEVATED (C) | Maintain | 2026-12-31 |
+| 🔴 Bonds | 4.00 | 74% | `▄▃▄▃▁▂▁▅▆█▆▄` | 17d* | 0.47 | 4% | 52 | 🟢 Q1 | **CRITICAL** (L) | Maintain | 2026-10-07 |
+| 🟢 Emerging Markets | 3.45 | 11% | `▁▁▂▁▂▂▂▂▄▃▄█` | -- | 0.46 | 41% | 52 | 🟢 Q1 | Normal | Maintain | 2026-09-02 |
 
 > **Quadrants** (patent §6.5): Q1 STABLE · Q2 FRAGILE · Q3 ROTATING · Q4 CRITICAL. Cuts at Λ-F percentile P75 and Reflexivity R≥60. *Asterisk* = reflexivity components partly unavailable.
 > **Actions** are diagnostic, not investment advice — see disclaimer at bottom of page.
