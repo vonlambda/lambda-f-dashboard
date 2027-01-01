@@ -202,7 +202,6 @@ hard-coded numbers, no selection bias. Full ledger at
 | 2026-10-15 | Crypto (BTC) | Q4 | Q4 | 19.7% | 47.6% | _pending_ | _pending_ |
 | 2026-10-14 | Ethereum | Q4 | Q4 | 19.4% | 45.1% | _pending_ | _pending_ |
 | 2026-10-07 | Bonds | CRITICAL | Q3 | 0.0% | 0.0% | _pending_ | _pending_ |
-| 2026-10-03 | Bonds | CRITICAL | Q1 | 0.0% | 0.0% | _pending_ | _pending_ |
 <!-- RECENT_CALLS_END -->
 
 </details>
@@ -220,6 +219,7 @@ materialized as real events).
 <!-- EPISODE_LEDGER_START -->
 | Episode | Market | Opened | Quadrant | Peak Λ% | Status | Outcome | Drawdown |
 |---------|--------|--------|----------|---------|--------|---------|----------|
+| `GERM-2026-12-31` | Germany (EWG) | 2026-12-31 | Q1 | 7.0 | ACTIVE | 🟡 OPEN | _n/a_ |
 | `CRYP-2026-12-06` | Crypto (BTC) | 2026-12-06 | Q1 | 88.0 | ACTIVE | 🟡 OPEN | _n/a_ |
 | `ETHE-2026-12-06` | Ethereum | 2026-12-06 | Q1 | 94.0 | ACTIVE | 🟡 OPEN | _n/a_ |
 | `SILV-2026-11-25` | Silver | 2026-11-25 | Q1 | 52.0 | ACTIVE | 🟡 OPEN | _n/a_ |
@@ -234,9 +234,8 @@ materialized as real events).
 | `Bonds-2026-09-29` | Bonds | 2026-09-29 | Q3 | _n/a_ | RESOLVED | ⚪ FP | 1.4% |
 | `Bonds-2026-09-25` | Bonds | 2026-09-25 | Q3 | _n/a_ | RESOLVED | ⚪ FP | 2.8% |
 | `Bonds-2026-09-23` | Bonds | 2026-09-23 | Q3 | _n/a_ | RESOLVED | ⚪ FP | 4.2% |
-| `Bonds-2026-09-14` | Bonds | 2026-09-14 | Q3 | _n/a_ | RESOLVED | ⚪ FP | 4.7% |
 
-**7 open · 14 TP · 73 FP · Resolved hit-rate: 16.1% · Resolution rate: 87/108**
+**8 open · 14 TP · 73 FP · Resolved hit-rate: 16.1% · Resolution rate: 87/108**
 <!-- EPISODE_LEDGER_END -->
 
 </details>
