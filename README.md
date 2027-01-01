@@ -17,24 +17,22 @@ A proprietary framework for detecting institutional regime shifts before price i
 
 ### Δ since yesterday
 
-- 🟠 **Germany (EWG)**: Normal ↑ ELEVATED
-
-_Unchanged: Commodities, Gold, Silver, Crypto (BTC), Ethereum, US Equity (SPY), UK Equity (EWU), Bonds, Emerging Markets._
+_No regime changes since yesterday._
 
 ### Live signal table
 
 | Market | Λ-F | Λ% | 30d Trend | Elev | Corr | C% | R | Quadrant | Regime | Action | Since |
 |--------|-----|----|-----------|------|------|----|---|----------|--------|--------|-------|
-| 🟢 Commodities | 3.23 | 7% | `▁▃▂▁▁▂▆▆▆▆█▅` | -- | 0.18 | 52% | 52 | 🟢 Q1 | Normal | Maintain | 2026-10-27 |
-| 🟢 Gold | 3.62 | 4% | `▇█▆▆▃▂▁▁▁▃▃▂` | -- | 0.26 | 69% | 52 | 🟢 Q1 | Normal | Maintain | 2026-12-29 |
-| 🟢 Silver | 3.61 | 11% | `▁▁▂▂▁▃▄▄▇▇█▄` | -- | 0.21 | 65% | 52 | 🟢 Q1 | Normal | Maintain | 2026-12-30 |
-| 🟠 Crypto (BTC) | 3.93 | 66% | `▇▆▅█▆▅▅▆▃▁▁▂` | 6d | 0.67 | 26% | 60 | 🟢 Q1 | ELEVATED (L) | Maintain | 2026-12-27 |
-| 🟠 Ethereum | 3.94 | 48% | `▂▃▂▄▃▄▄█▄▁▁▂` | 3d | 0.74 | 44% | 60 | 🟢 Q1 | ELEVATED (L) | Maintain | 2026-12-27 |
-| 🟠 US Equity (SPY) | 3.64 | 46% | `▃▃▂▁▂▄▄▆█▆▆▅` | -- | 0.54 | 83% | 52 | 🟢 Q1 | ELEVATED (C) | Maintain | 2026-12-16 |
-| 🟠 UK Equity (EWU) | 3.83 | 38% | `▁▄▃▂▅▇▆▅▅▆█▆` | -- | 0.77 | 90% | 52 | 🟢 Q1 | ELEVATED (C) | Maintain | 2026-12-29 |
-| 🟠 🆕 Germany (EWG) | 3.66 | 7% | `▇▅▂▁▄▄▃▃▄▇█▆` | -- | 0.66 | 77% | 52 | 🟢 Q1 | ELEVATED (C) | Maintain | 2026-12-31 |
-| 🔴 Bonds | 4.00 | 74% | `▄▃▄▃▁▂▁▅▆█▆▄` | 17d* | 0.47 | 4% | 52 | 🟢 Q1 | **CRITICAL** (L) | Maintain | 2026-10-07 |
-| 🟢 Emerging Markets | 3.45 | 11% | `▁▁▂▁▂▂▂▂▄▃▄█` | -- | 0.46 | 41% | 52 | 🟢 Q1 | Normal | Maintain | 2026-09-02 |
+| 🟢 Commodities | 3.20 | 3% | `▂▃▂▁▂▃▆▅▅▆█▄` | -- | 0.17 | 46% | 49 | 🟢 Q1 | Normal | Maintain | 2026-10-27 |
+| 🟢 Gold | 3.56 | 2% | `█▆▆▅▂▁▁▁▂▃▄▁` | -- | 0.27 | 73% | 49 | 🟢 Q1 | Normal | Maintain | 2026-12-29 |
+| 🟢 Silver | 3.57 | 7% | `▁▁▂▁▂▃▃▅▆▇█▂` | -- | 0.21 | 66% | 49 | 🟢 Q1 | Normal | Maintain | 2026-12-30 |
+| 🟠 Crypto (BTC) | 3.95 | 71% | `▆▆▆█▅▅▆▅▁▁▁▃` | 6d | 0.66 | 23% | 60 | 🟢 Q1 | ELEVATED (L) | Maintain | 2026-12-27 |
+| 🟠 Ethereum | 3.98 | 61% | `▂▂▃▄▃▄▇█▂▁▁▂` | 3d | 0.73 | 41% | 60 | 🟢 Q1 | ELEVATED (L) | Maintain | 2026-12-27 |
+| 🟠 US Equity (SPY) | 3.58 | 32% | `▃▃▁▁▄▄▅▇█▆▆▄` | -- | 0.56 | 86% | 49 | 🟢 Q1 | ELEVATED (C) | Maintain | 2026-12-16 |
+| 🟠 UK Equity (EWU) | 3.84 | 43% | `▂▄▁▄▇▇▆▅▆█▆▆` | -- | 0.77 | 89% | 49 | 🟢 Q1 | ELEVATED (C) | Maintain | 2026-12-29 |
+| 🟠 Germany (EWG) | 3.64 | 6% | `▆▃▁▁▅▂▃▂▅█▅▅` | -- | 0.68 | 82% | 49 | 🟢 Q1 | ELEVATED (C) | Maintain | 2026-12-31 |
+| 🔴 Bonds | 3.93 | 58% | `▁▃▄▂▁▁▁▆█▇▅▂` | 16d* | 0.49 | 5% | 49 | 🟢 Q1 | **CRITICAL** (L) | Maintain | 2026-10-07 |
+| 🟢 Emerging Markets | 3.43 | 11% | `▁▂▂▁▂▂▂▂▄▄▄█` | -- | 0.48 | 44% | 49 | 🟢 Q1 | Normal | Maintain | 2026-09-02 |
 
 > **Quadrants** (patent §6.5): Q1 STABLE · Q2 FRAGILE · Q3 ROTATING · Q4 CRITICAL. Cuts at Λ-F percentile P75 and Reflexivity R≥60. *Asterisk* = reflexivity components partly unavailable.
 > **Actions** are diagnostic, not investment advice — see disclaimer at bottom of page.
